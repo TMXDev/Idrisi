@@ -1,0 +1,52 @@
+Ref,Value,From,To,Design intent - provisional
+F1,500 mA hold candidate,VBUS,FUSED,Select by hot hold trip and drop
+R1,5.1k 1%,CC1,GND,Separate Rd
+R2,5.1k 1%,CC2,GND,Separate Rd
+R3,27R 1%,USB_P,DP,Near U1
+R4,27R 1%,USB_M,DM,Near U1
+R5,10k,SS_N,V33,Flash select
+R6,1k,SS_N,BOOT,SW5 to GND
+R7,1k,XOUT,XTAL_B,Reference oscillator
+R8,10k,RUN,V33,SW6 to GND
+R9,37.4k 0.1%,VBAT,FB,U4 output divider
+R10,10k 0.1%,FB,GND,U4 output divider
+R11,10k,PUMP_EN,GND,Default off
+R12,390k 1%,IREF,GND,Panel reference
+R13,10k,CS_N,V33,Inactive at boot
+R14,10k,RES_N,GND,Hold display reset at boot
+R15,330R,PWM_A,PZ_A,Check capacitive transient
+R16,330R,PWM_B,PZ_B,Check capacitive transient
+R17,4.7k,SDA,EXT33,Fit only with link and check parallel pulls
+R18,4.7k,SCL,EXT33,Fit only with link and check parallel pulls
+R19,0R,V33,EXT33,Normally fitted for Qwiic after budget check
+R20,2.2k,V33,PWR_A,Check LED current
+R21,2.2k,LED,USER_A,Check LED current
+D2,0603 red,PWR_A,GND,Anode first
+D3,0603 green,USER_A,GND,Anode first
+C1,100n,V33,GND,U1 pin 1
+C2,100n,V33,GND,U1 pin 10
+C3,100n,V33,GND,U1 pin 22
+C4,100n,V33,GND,U1 pin 33
+C5,100n,V33,GND,U1 pin 42
+C6,100n,V33,GND,U1 pin 49
+C7,100n,V33,GND,U1 pin 43
+C8,100n,V33,GND,U1 pin 48
+C9,100n,V11,GND,U1 pin 23
+C10,100n,V11,GND,U1 pin 50
+C11,1u,V33,GND,U1 pin 44
+C12,1u,V11,GND,U1 pin 45
+C13,100n,V33,GND,U2 pin 8
+C14,15p C0G,XIN,GND,ABM8-272-T3 only
+C15,15p C0G,XTAL_B,GND,ABM8-272-T3 only
+C16,100n,RUN,GND,Check reset timing
+C17,1u,FUSED,GND,U3 in
+C18,4.7u,V33,GND,U3 out
+C19,2.2u,FUSED,GND,U4 in
+C20,4.7u,VBAT,GND,U4 out
+C21,1u,V33,GND,Panel 9
+C22,1u,VBAT,GND,Panel 6
+C23,1u 16V,C2P,C2N,Flying
+C24,1u 16V,C1P,C1N,Flying
+C25,2.2u 16V,VCC,GND,Panel 28 - confirm Fig 1.6.2
+C26,4.7u 16V X7R,VCOMH,GND,Panel 27 - confirm Fig 1.6.2
+C27,100n,VBUS,GND,D1

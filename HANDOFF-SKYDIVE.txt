@@ -1,0 +1,40 @@
+IDRISI HANDOFF - 2026-12-26
+Status: WORK IN PROGRESS. NOT FOR FABRICATION. No purchase or manufacture.
+Root: C:\Users\Yassi\OneDrive\Desktop\Idrisi-Project\Idrisi
+Original archive: C:\Users\Yassi\Downloads\Idrisi-Skydive.zip. Preserve it and the extracted original sources and attribution.
+
+User scope: Continue outside Fabricate. Prioritize PCB parts and design; drop game-engine work.
+Do not purchase, order, manufacture or submit to Fabricate. Do not claim AI work was user-authored.
+
+Read START-HERE.txt, Idrisi-Rev2.pdf and ENGINEERING-WORK-LOG.txt in the root.
+The work log records sources, checks, caveats and open decisions. Recheck sources independently.
+
+Original hardware\Study.kicad_pcb is only a placement study: 0 tracks, 66 unrouted.
+It has two silk warnings and ignored checks; no original schematic existed. Preserve it unchanged.
+
+New WIP project: hardware\Idrisi-Design-WIP\Idrisi-Design-WIP.kicad_pro and .kicad_sch.
+The schematic is incomplete and the new board is not routed or release-ready.
+WIP includes RP2040, QSPI flash/boot, decoupling, crystal, reset, SWD and USB-C logical nets.
+Exported .net confirms D1 logical connections to both USB data nets, VBUS_RAW and GND.
+This is not PCB or system ESD validation. J1 has no footprint; VBUS_RAW has no power circuit.
+
+Critical blockers: panel fold/J2 pin mapping and connector fit remain unproven; see hardware\Panel-Crosscheck-WIP.csv.
+Panel VDD max is 3.3 V with no positive tolerance margin; pump VBAT needs 3.5-4.2 V.
+Panel startup/shutdown sequencing and abrupt USB-loss behavior remain unresolved; see work log.
+Exact parts, footprints, pad mapping, rail corners, ESR, power budget, thermals, ESD,
+impedance/stackup, clearances, enclosure and physical validation are not complete.
+
+RECOMMENDED NEXT STEPS
+1. Review the work log and sources; inspect the current WIP schematic, not the original study.
+2. Assess D1 footprint, signal loading, ESD paths and ERC; see work log for netlist check.
+3. Prove USB input, rail corners and panel power sequencing before connecting the panel.
+   Regulators and bleed loads in the log are candidates only, not approved designs.
+4. Resolve panel fold and J2 mapping with vendor evidence and physical checks.
+5. Finish schematic and independently verify every part, net and footprint.
+6. Then complete PCB placement, routing, stackup, DRC and mechanical/assembly review.
+   Do not claim release readiness without the necessary evidence and physical validation.
+
+   SOFTWARE STATUS
+   Host tests and simulator smoke checks passed as logged; they do not validate hardware.
+   firmware-wip is an unbuilt, non-flashable probe and linker fragment, not production firmware.
+   Pico extension/SDK setup was still in progress at last check; verify its current status.

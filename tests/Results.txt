@@ -1,0 +1,4 @@
+PASS bounce, short chord, edges, page packing, busy frame, one hour of simulated ticks
+PASS sequence wrap, game mismatch, 512 one-bit corruption cases and 512 interrupted programming prefixes
+PASS synthetic UF2 range guard and rejection cases
+PASS plan consistency: 252 pin entries, 53 nets. SWCLK and SWDIO await pads. J2 mapping unresolved.

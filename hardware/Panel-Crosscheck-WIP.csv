@@ -1,0 +1,31 @@
+panel_pin,vendor_symbol,plan_net,J2_pad,assessment
+1,NC_GND,GND,TBD,Supporting pin to ground
+2,C2P,C2P,TBD,Flying cap pair with pin 3
+3,C2N,C2N,TBD,Flying cap pair with pin 2
+4,C1P,C1P,TBD,Flying cap pair with pin 5
+5,C1N,C1N,TBD,Flying cap pair with pin 4
+6,VBAT,VBAT,TBD,Internal converter supply 3.5 to 4.2 V
+7,NC,NC,TBD,Reserved pin
+8,VSS,GND,TBD,Logic ground
+9,VDD,V33,TBD,OPEN - 3.3 V nominal has no positive margin; lower rail candidate
+10,BS0,GND,TBD,4-wire SPI selection 0
+11,BS1,GND,TBD,4-wire SPI selection 0
+12,BS2,GND,TBD,4-wire SPI selection 0
+13,CS#,CS_N,TBD,Buffer and safe power-off state TBD
+14,RES#,RES_N,TBD,Buffer and safe power-off state TBD
+15,D/C#,DC,TBD,Buffer and safe power-off state TBD
+16,R/W#,GND,TBD,SSD1306 8.1.3 permits GND in 4-wire SPI; vendor and pad mapping TBD
+17,E/RD#,GND,TBD,SSD1306 8.1.3 permits GND in 4-wire SPI; vendor and pad mapping TBD
+18,D0,SCK,TBD,Serial clock; buffer and timing TBD
+19,D1,MOSI,TBD,Serial input; buffer and timing TBD
+20,D2,NC,TBD,SSD1306 8.1.3 says leave open in 4-wire SPI; vendor and pad mapping TBD
+21,D3,GND,TBD,SSD1306 8.1.3 permits GND in 4-wire SPI; vendor and pad mapping TBD
+22,D4,GND,TBD,SSD1306 8.1.3 permits GND in 4-wire SPI; vendor and pad mapping TBD
+23,D5,GND,TBD,SSD1306 8.1.3 permits GND in 4-wire SPI; vendor and pad mapping TBD
+24,D6,GND,TBD,SSD1306 8.1.3 permits GND in 4-wire SPI; vendor and pad mapping TBD
+25,D7,GND,TBD,SSD1306 8.1.3 permits GND in 4-wire SPI; vendor and pad mapping TBD
+26,IREF,IREF,TBD,390k reference candidate to VSS
+27,VCOMH,VCOMH,TBD,Capacitor to VSS
+28,VCC,VCC,TBD,Internal converter output and stabilization capacitor
+29,VLSS,GND,TBD,Analog ground to VSS
+30,NC_GND,GND,TBD,Supporting pin to ground

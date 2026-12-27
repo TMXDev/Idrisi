@@ -1,0 +1,13 @@
+Ref,Candidate,Decision
+U1,RP2040,Verify EP and paste pattern
+U2,W25Q128JVSIQ,16 MiB SOIC 208 mil verify actual body and pin one
+U3,AP2112K-3.3TRG1,Hold until panel logic upper limit solved
+U4,TLV76701DRVR,3.792 V candidate WSON confirm cost and low load
+D1,USBLC6-2SC6,ESD no sustained overvoltage protection
+J1,TYPE-C-31-M-12,Verify overhang and retention
+J2,FH12-30S-0.5SH(55),No connection until folded tail proven
+J3,BM04B-SRSS-TB(LF)(SN),Vertical verify cable access
+Y1,ABM8-272-T3,Check drive and startup
+BZ1,PKMCS0909E4000-R1,External piezo check stock SPL and loading
+SW1-SW6,C&K PTS810 family,Trial size only choose force and complete suffix
+PANEL,ER-OLED0.96-1.3W,White top contact tail for proposed fold confirm lot

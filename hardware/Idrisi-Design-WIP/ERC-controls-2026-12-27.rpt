@@ -1,0 +1,179 @@
+ERC report (2026-12-27T01:38:35, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(1850 mils, 3250 mils): Symbol #PWR02 Pin 1 [Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(1850 mils, 4250 mils): Symbol #PWR01 Pin 1 [Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 2150 mils): Symbol U1 Pin 2 [GPIO0, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 2250 mils): Symbol U1 Pin 3 [GPIO1, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 2350 mils): Symbol U1 Pin 4 [GPIO2, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 2450 mils): Symbol U1 Pin 5 [GPIO3, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 2550 mils): Symbol U1 Pin 6 [GPIO4, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 2650 mils): Symbol U1 Pin 7 [GPIO5, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 2750 mils): Symbol U1 Pin 8 [GPIO6, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 2850 mils): Symbol U1 Pin 9 [GPIO7, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 2950 mils): Symbol U1 Pin 11 [GPIO8, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 3050 mils): Symbol U1 Pin 12 [GPIO9, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 3550 mils): Symbol U1 Pin 17 [GPIO14, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 3650 mils): Symbol U1 Pin 18 [GPIO15, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 3750 mils): Symbol U1 Pin 27 [GPIO16, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 3850 mils): Symbol U1 Pin 28 [GPIO17, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 3950 mils): Symbol U1 Pin 29 [GPIO18, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 4050 mils): Symbol U1 Pin 30 [GPIO19, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 4150 mils): Symbol U1 Pin 31 [GPIO20, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 4250 mils): Symbol U1 Pin 32 [GPIO21, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 4350 mils): Symbol U1 Pin 34 [GPIO22, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 4450 mils): Symbol U1 Pin 35 [GPIO23, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 4550 mils): Symbol U1 Pin 36 [GPIO24, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 4650 mils): Symbol U1 Pin 37 [GPIO25, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 4850 mils): Symbol U1 Pin 38 [GPIO26/ADC0, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 4950 mils): Symbol U1 Pin 39 [GPIO27/ADC1, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 5050 mils): Symbol U1 Pin 40 [GPIO28/ADC2, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5100 mils, 5150 mils): Symbol U1 Pin 41 [GPIO29/ADC3, Bidirectional, Line]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(1050 mils, 3200 mils): Symbol C13 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(1150 mils, 4850 mils): Symbol C14 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(1150 mils, 5450 mils): Symbol C15 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(1400 mils, 6450 mils): Symbol C1 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(1900 mils, 6450 mils): Symbol C2 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (Crystal*)
+    ; warning
+    @(2100 mils, 5000 mils): Symbol Y1 [Crystal_GND24]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(2400 mils, 6450 mils): Symbol C3 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(2550 mils, 2850 mils): Symbol R6 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(2750 mils, 4650 mils): Symbol R7 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(2900 mils, 6450 mils): Symbol C4 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(3400 mils, 6450 mils): Symbol C5 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(3900 mils, 6450 mils): Symbol C6 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(4400 mils, 6450 mils): Symbol C7 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(4900 mils, 6450 mils): Symbol C8 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(5500 mils, 5700 mils): Symbol C9 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(6000 mils, 5700 mils): Symbol C10 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (Pin* Test*)
+    ; warning
+    @(6100 mils, 4000 mils): Symbol TP1 [TestPoint]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (Pin* Test*)
+    ; warning
+    @(6100 mils, 4700 mils): Symbol TP3 [TestPoint]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(6500 mils, 5700 mils): Symbol C12 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(6550 mils, 2200 mils): Symbol R8 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(7250 mils, 5700 mils): Symbol C11 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (Pin* Test*)
+    ; warning
+    @(7300 mils, 4000 mils): Symbol TP2 [TestPoint]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (Pin* Test*)
+    ; warning
+    @(7300 mils, 4700 mils): Symbol TP4 [TestPoint]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (USB*C*Receptacle*)
+    ; warning
+    @(8700 mils, 4150 mils): Symbol J1 [USB_C_Receptacle_USB2.0_16P]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(9000 mils, 2200 mils): Symbol R3 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(9000 mils, 2800 mils): Symbol R4 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(9950 mils, 3400 mils): Symbol R1 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(10600 mils, 3400 mils): Symbol R2 [R]
+
+***** Sheet /Controls/
+
+ ** ERC messages: 56  Errors 28  Warnings 28
+
+ ** Ignored checks:
+    - None

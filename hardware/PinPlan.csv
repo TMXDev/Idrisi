@@ -1,0 +1,151 @@
+Ref,Physical pin,Net (- is NC),Role or check
+U1,1,V33,V33
+U1,2,-,GP0
+U1,3,-,GP1
+U1,4,SCK,GP2
+U1,5,MOSI,GP3
+U1,6,PUMP_EN,GP4
+U1,7,CS_N,GP5
+U1,8,DC,GP6
+U1,9,RES_N,GP7
+U1,10,V33,V33
+U1,11,SDA,GP8
+U1,12,SCL,GP9
+U1,13,B1,GP10
+U1,14,B2,GP11
+U1,15,B3,GP12
+U1,16,B4,GP13
+U1,17,PWM_A,GP14
+U1,18,PWM_B,GP15
+U1,19,GND,GND
+U1,20,XIN,XIN
+U1,21,XOUT,XOUT
+U1,22,V33,V33
+U1,23,V11,V11
+U1,24,SWCLK,SWCLK
+U1,25,SWDIO,SWDIO
+U1,26,RUN,RUN
+U1,27,-,GP16
+U1,28,-,GP17
+U1,29,-,GP18
+U1,30,-,GP19
+U1,31,-,GP20
+U1,32,-,GP21
+U1,33,V33,V33
+U1,34,-,GP22
+U1,35,-,GP23
+U1,36,-,GP24
+U1,37,LED,GP25
+U1,38,-,GP26
+U1,39,-,GP27
+U1,40,-,GP28
+U1,41,-,GP29
+U1,42,V33,V33
+U1,43,V33,V33
+U1,44,V33,V33
+U1,45,V11,V11
+U1,46,DM,DM
+U1,47,DP,DP
+U1,48,V33,V33
+U1,49,V33,V33
+U1,50,V11,V11
+U1,51,SD3,SD3
+U1,52,QCLK,QCLK
+U1,53,SD0,SD0
+U1,54,SD2,SD2
+U1,55,SD1,SD1
+U1,56,SS_N,SS_N
+U1,57,GND,GND
+U2,1,SS_N,Confirm on exact part
+U2,2,SD1,Confirm on exact part
+U2,3,SD2,Confirm on exact part
+U2,4,GND,Confirm on exact part
+U2,5,SD0,Confirm on exact part
+U2,6,QCLK,Confirm on exact part
+U2,7,SD3,Confirm on exact part
+U2,8,V33,Confirm on exact part
+U3,1,FUSED,Confirm on exact part
+U3,2,GND,Confirm on exact part
+U3,3,FUSED,Confirm on exact part
+U3,4,-,Confirm on exact part
+U3,5,V33,Confirm on exact part
+J1,A1,GND,Confirm on exact part
+J1,B1,GND,Confirm on exact part
+J1,A12,GND,Confirm on exact part
+J1,B12,GND,Confirm on exact part
+J1,SH,GND,Confirm on exact part
+J1,A4,VBUS,Confirm on exact part
+J1,B4,VBUS,Confirm on exact part
+J1,A9,VBUS,Confirm on exact part
+J1,B9,VBUS,Confirm on exact part
+J1,A5,CC1,Confirm on exact part
+J1,B5,CC2,Confirm on exact part
+J1,A6,USB_P,Confirm on exact part
+J1,B6,USB_P,Confirm on exact part
+J1,A7,USB_M,Confirm on exact part
+J1,B7,USB_M,Confirm on exact part
+J3,1,GND,Confirm on exact part
+J3,2,EXT33,Confirm on exact part
+J3,3,SDA,Confirm on exact part
+J3,4,SCL,Confirm on exact part
+BZ1,1,PZ_A,Confirm on exact part
+BZ1,2,PZ_B,Confirm on exact part
+Y1,1,XIN,Confirm on exact part
+Y1,2,GND,Confirm on exact part
+Y1,3,XTAL_B,Confirm on exact part
+Y1,4,GND,Confirm on exact part
+D1,1,USB_P,Confirm on exact part
+D1,2,GND,Confirm on exact part
+D1,3,USB_M,Confirm on exact part
+D1,4,USB_M,Confirm on exact part
+D1,5,VBUS,Confirm on exact part
+D1,6,USB_P,Confirm on exact part
+SW1,1,B1,Confirm on exact part
+SW1,2,GND,Confirm on exact part
+SW2,1,B2,Confirm on exact part
+SW2,2,GND,Confirm on exact part
+SW3,1,B3,Confirm on exact part
+SW3,2,GND,Confirm on exact part
+SW4,1,B4,Confirm on exact part
+SW4,2,GND,Confirm on exact part
+SW5,1,BOOT,Confirm on exact part
+SW5,2,GND,Confirm on exact part
+SW6,1,RUN,Confirm on exact part
+SW6,2,GND,Confirm on exact part
+U4,1,VBAT,Confirm on exact part
+U4,2,FB,Confirm on exact part
+U4,3,GND,Confirm on exact part
+U4,4,PUMP_EN,Confirm on exact part
+U4,5,GND,Confirm on exact part
+U4,6,FUSED,Confirm on exact part
+U4,7,GND,"EP to GND, check pad ID"
+PANEL,1,GND,Panel numbering only - map to J2 after fold check
+PANEL,2,C2P,Panel numbering only - map to J2 after fold check
+PANEL,3,C2N,Panel numbering only - map to J2 after fold check
+PANEL,4,C1P,Panel numbering only - map to J2 after fold check
+PANEL,5,C1N,Panel numbering only - map to J2 after fold check
+PANEL,6,VBAT,Panel numbering only - map to J2 after fold check
+PANEL,7,-,Panel numbering only - map to J2 after fold check
+PANEL,8,GND,Panel numbering only - map to J2 after fold check
+PANEL,9,V33,Panel numbering only - map to J2 after fold check
+PANEL,10,GND,Panel numbering only - map to J2 after fold check
+PANEL,11,GND,Panel numbering only - map to J2 after fold check
+PANEL,12,GND,Panel numbering only - map to J2 after fold check
+PANEL,13,CS_N,Panel numbering only - map to J2 after fold check
+PANEL,14,RES_N,Panel numbering only - map to J2 after fold check
+PANEL,15,DC,Panel numbering only - map to J2 after fold check
+PANEL,16,GND,Panel numbering only - map to J2 after fold check
+PANEL,17,GND,Panel numbering only - map to J2 after fold check
+PANEL,18,SCK,Panel numbering only - map to J2 after fold check
+PANEL,19,MOSI,Panel numbering only - map to J2 after fold check
+PANEL,20,-,Panel numbering only - map to J2 after fold check
+PANEL,21,GND,Panel numbering only - map to J2 after fold check
+PANEL,22,GND,Panel numbering only - map to J2 after fold check
+PANEL,23,GND,Panel numbering only - map to J2 after fold check
+PANEL,24,GND,Panel numbering only - map to J2 after fold check
+PANEL,25,GND,Panel numbering only - map to J2 after fold check
+PANEL,26,IREF,Panel numbering only - map to J2 after fold check
+PANEL,27,VCOMH,Panel numbering only - map to J2 after fold check
+PANEL,28,VCC,Panel numbering only - map to J2 after fold check
+PANEL,29,GND,Panel numbering only - map to J2 after fold check
+PANEL,30,GND,Panel numbering only - map to J2 after fold check

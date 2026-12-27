@@ -1,0 +1,5 @@
+build/
+.history/
+*.kicad_prl
+*.lck
+.vscode/

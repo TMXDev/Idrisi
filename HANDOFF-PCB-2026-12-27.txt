@@ -1,0 +1,11 @@
+IDRISI PCB HANDOFF - 2026-12-27
+STATUS: INCOMPLETE / NOT FOR FABRICATION. This is an engineering work-in-progress, not a released or tested board. Preserve the original files; do not order, manufacture or submit to Fabricate.
+
+START: Read START-HERE.txt and ENGINEERING-WORK-LOG.txt. Open the KiCad project in hardware/Idrisi-Design-WIP; preserve original files. Confirm project-local library paths on the next machine.
+
+STATE: Controls sheet has four provisional buttons, 10k pull-ups and 1k series resistors. Display/pump GPIO labels lack destinations. TP1-TP4 use provisional SMD pads. Local D1 and 0603 footprints are unassigned candidates, not validated for assembly. See the work log for sources and limitations.
+
+CHECKS: ERC-button-series-2026-12-27.rpt has 22 errors, 44 warnings and zero ignored tests. The PCB was empty and has not been updated from the schematic. No hardware test is claimed. Resolve findings, not simply waive them.
+
+NEXT: Finish schematic destinations and power design. Validate display sequencing, connectors, button protection, firmware and exact components/footprints.
+Then update and lay out the PCB, run ERC/DRC, review mechanical fit and assembly, and prototype/test before any release.

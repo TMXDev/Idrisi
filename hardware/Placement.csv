@@ -1,0 +1,16 @@
+Ref,Study footprint only,X mm,Y mm,Side,KiCad deg
+J1,Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12,6.25,2.45,B,0.0
+J2,Connector_FFC-FPC:Hirose_FH12-30S-0.5SH_1x30-1MP_P0.50mm_Horizontal,25,18.7,B,180.0
+J3,Connector_JST:JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical,8,30,B,180.0
+U1,Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm,17.5,7,B,180.0
+U2,Package_SO:SOIC-8_5.3x5.3mm_P1.27mm,27,6,B,0.0
+Y1,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,18,13,B,180.0
+BZ1,Buzzer_Beeper:Buzzer_Murata_PKMCS0909E,41.5,15,B,180.0
+SW1,Button_Switch_SMD:SW_SPST_PTS810,6,14,F,0.0
+SW2,Button_Switch_SMD:SW_SPST_PTS810,6,25,F,0.0
+SW3,Button_Switch_SMD:SW_SPST_PTS810,44,14,F,0.0
+SW4,Button_Switch_SMD:SW_SPST_PTS810,44,25,F,0.0
+SW5,Button_Switch_SMD:SW_SPST_PTS810,38,30,B,180.0
+SW6,Button_Switch_SMD:SW_SPST_PTS810,44,30,B,180.0
+U3,Package_TO_SOT_SMD:SOT-23-5,5,12,B,180.0
+D1,Package_TO_SOT_SMD:SOT-23-6,10,10.8,B,180.0
